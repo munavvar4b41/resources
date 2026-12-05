@@ -20,7 +20,7 @@ done
 ```desktop
 [Desktop Entry]
 Name=Grok Bot
-Exec=toolbox run -c dev gtk-launch grok-bot %U
+Exec=toolbox run -c dev grok-bot
 Terminal=false
 Type=Application
 Icon=grok-bot

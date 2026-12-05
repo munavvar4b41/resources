@@ -22,7 +22,7 @@ toolbox run -c dev cp /usr/share/pixmaps/co.anysphere.cursor.png ~/.local/share/
 Name=Grok Build
 Comment=The AI Code Editor.
 GenericName=Text Editor
-Exec=toolbox run -c dev gtk-launch cursor %F
+Exec=toolbox run -c dev /usr/share/cursor/grokbuild
 Icon=co.anysphere.cursor
 Type=Application
 Terminal=false

@@ -24,7 +24,7 @@ toolbox run -c dev cp /usr/share/pixmaps/vscode.png ~/.local/share/icons/hicolor
 Name=Visual Studio Code
 Comment=Code Editing. Redefined.
 GenericName=Text Editor
-Exec=toolbox run -c dev gtk-launch com.microsoft.VSCode %F
+Exec=toolbox run -c dev code
 Icon=vscode
 Type=Application
 Terminal=false
@@ -37,7 +37,7 @@ Keywords=vscode;
 
 [Desktop Action new-empty-window]
 Name=New Empty Window
-Exec=toolbox run -c dev /usr/share/code/code --new-window %F
+Exec=toolbox run -c dev code --new-window
 Icon=vscode
 ```
 
